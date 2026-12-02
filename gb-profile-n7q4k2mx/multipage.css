@@ -335,7 +335,8 @@
   display: block;
   color: var(--brass);
   font-family: var(--serif);
-  font-size: clamp(50px, 5vw, 72px);
+  font-size: clamp(30px, 3.4vw, 46px);
+  overflow-wrap: anywhere;
   font-style: italic;
   font-weight: 400;
   letter-spacing: -.045em;
@@ -388,6 +389,7 @@
   font-size: 24px;
   font-style: italic;
   font-weight: 400;
+  max-width: 13ch;
 }
 .drawer-case-list dl {
   display: grid;
@@ -751,3 +753,22 @@
   .drawer-layer,
   .detail-drawer { animation: none; }
 }
+
+/* Readable profile copy while preserving the navy-and-brass visual system. */
+.dashboard-heading p,
+.dashboard-card-copy > span,
+.drawer-intro > p,
+.drawer-capabilities p,
+.drawer-impact-grid p,
+.drawer-case-list dd,
+.drawer-timeline p { font-size: 1rem; }
+
+.dashboard-stats span,
+.drawer-impact-grid article > span,
+.drawer-timeline small,
+.drawer-timeline article strong,
+.drawer-qualification small,
+.drawer-case-list dt { font-size: .875rem; letter-spacing: .04em; }
+
+.drawer-impact-grid article,
+.drawer-timeline article > div { min-width: 0; }
